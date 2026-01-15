@@ -1,0 +1,9 @@
+flask
+flask-cors
+torch
+transformers
+sentencepiece
+scikit-learn
+numpy
+groq
+langdetect
